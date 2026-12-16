@@ -38,7 +38,7 @@
 <details>
 <summary align="center"><code><b>(music)</b></code></summary>
 <br>
-<p align="center"><code><b>- любимая группа: Type O Negative. (любимые песни от них - лове.)<br>- любимые жанры: ???<br>- так же слушаю: ПЕРВЫЙ РАЗ - GATASKI ; Gods Time X - Melly Mike ; Катюша - Игорь Раевский, Академический Ансамбль имени А.В.Александрова ; Ни вчера, ни завтра - T-Fest ; Иордан (Original Atlantida Version) - Noize MC, Atlantida Project ; Bapes - Soulja Boy ; F2 - flvmey ; Гиперпространство - Atlantida Project ; 700 Main Street - DAT ADAM ; L.A.LOVE (la la) (feat. YG) - Fergie, YG ; sekairotten - sekairotten ; mania × mylancore (Speed Up) - hxtemore ; RAHHHH - Kamiyada+Remix - alt!, Kamiyada+ ; 2 WILD FOR THE WORLD - triplesixdelete ; Rollin (Air Raid Vehicle) - Limp Bizkit ; I Don't Wanna Be Me - Type O Negative ... AND MORE !!!</b></code></p>
+<p align="center"><code><b>- любимая группа: Type O Negative. (любые песни от них - лове.)<br>- любимые жанры: ???<br>- так же слушаю: ПЕРВЫЙ РАЗ - GATASKI ; Gods Time X - Melly Mike ; Катюша - Игорь Раевский, Академический Ансамбль имени А.В.Александрова ; Ни вчера, ни завтра - T-Fest ; Иордан (Original Atlantida Version) - Noize MC, Atlantida Project ; Bapes - Soulja Boy ; F2 - flvmey ; Гиперпространство - Atlantida Project ; 700 Main Street - DAT ADAM ; L.A.LOVE (la la) (feat. YG) - Fergie, YG ; sekairotten - sekairotten ; mania × mylancore (Speed Up) - hxtemore ; RAHHHH - Kamiyada+Remix - alt!, Kamiyada+ ; 2 WILD FOR THE WORLD - triplesixdelete ; Rollin (Air Raid Vehicle) - Limp Bizkit ; I Don't Wanna Be Me - Type O Negative ... AND MORE !!!</b></code></p>
 
 </details>
 
